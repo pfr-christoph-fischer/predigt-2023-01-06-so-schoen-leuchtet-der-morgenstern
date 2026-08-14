@@ -10,9 +10,9 @@ series: Epiphaniaszeit 2023
 summary: "Wenn 2024 jemand fragt, wofür die Kirche und die Christ:innen in Tailfingen stehen, dann kann es nur eine Antwort geben: Jesus. Sein herrliches Licht leuchtet in unseren Herzen. Leuchtet es auch in unserer Umgebung?"
 source: pfarrplaner
 source_id: "341@www.pfarrplaner.de"
-cover: cover.jpg
+cover: so-schoen-leuchtet-der-morgenstern.jpg
 cover_alt: "Titelbild zur Predigt \"So schön leuchtet der Morgenstern\"."
-audio: audio.mp3
+audio: so-schoen-leuchtet-der-morgenstern.mp3
 audio_duration: "14:07"
 legacy_id: 341
 events:
